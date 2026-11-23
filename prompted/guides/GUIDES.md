@@ -21,6 +21,7 @@ extended-family-of-ten-or-more | Posing an extended family of ten or more | Fami
 toddlers-who-wont-sit-still | Posing a toddler who won't sit still | Family | published
 first-five-minutes-of-a-session | What to say in the first five minutes of any session | Practice | published
 client-wants-to-look-thinner | What to say when a client wants to look thinner | Practice | published
+anniversary-session-30-years | Anniversary session prompts for a couple married 30 years | Couples | published
 
 Rules: every prompt quoted verbatim from dist/guides_data.json with its pose named; images via tools/guide-image.py only.
 
