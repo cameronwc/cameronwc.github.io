@@ -23,5 +23,6 @@ bible-verses-for-doubt | Bible verses for doubt, for when you are not sure you s
 bible-verses-for-protection | Bible verses for protection, for travel and the people you cannot watch | Protection | published
 bible-verses-for-patience-with-your-kids | Bible verses for patience, for the parent who shouted again this morning | Patience | published
 bible-verses-for-family-conflict | Bible verses for family conflict, for the relative you cannot talk to | Family | published
+bible-verses-for-trying-to-conceive | Bible verses for trying to conceive, for the month that did not work | Pregnancy | published
 
 Rules: every verse comes from tools/prayed/verses.json (extracted from the app's WEB text by tools/prayed-verses.py); sources live in tools/prayed/guides/*.json; render with tools/prayed-guide.py; check with tools/prayed-guide-check.py. No images, no email capture, no invented statistics or testimonials.
