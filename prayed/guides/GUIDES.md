@@ -25,5 +25,6 @@ bible-verses-for-patience-with-your-kids | Bible verses for patience, for the pa
 bible-verses-for-family-conflict | Bible verses for family conflict, for the relative you cannot talk to | Family | published
 bible-verses-for-trying-to-conceive | Bible verses for trying to conceive, for the month that did not work | Pregnancy | published
 bible-verses-for-a-new-baby | Bible verses for a new baby, for the first weeks and the nights | New baby | published
+bible-verses-for-a-cancer-diagnosis | Bible verses for a cancer diagnosis, for the week you were told | Illness | published
 
 Rules: every verse comes from tools/prayed/verses.json (extracted from the app's WEB text by tools/prayed-verses.py); sources live in tools/prayed/guides/*.json; render with tools/prayed-guide.py; check with tools/prayed-guide-check.py. No images, no email capture, no invented statistics or testimonials.
