@@ -26,6 +26,7 @@ sibling-poses-that-survive-a-fight | Sibling poses that survive a fight | Family
 midday-sun-poses-harsh-light | Midday sun: poses and prompts for the worst light of the day | Light | published
 blue-hour-poses-after-sunset | Blue hour: poses and prompts for after the sun is gone | Light | published
 beach-session-poses | Beach sessions: poses and prompts for sand, wind and glare | Location | published
+downtown-urban-session-poses | Downtown sessions: poses and prompts for city streets | Location | published
 
 Rules: every prompt quoted verbatim from dist/guides_data.json with its pose named; images via tools/guide-image.py only.
 
